@@ -1,0 +1,10 @@
+{
+  "name": "lru-utils-2",
+  "version": "1.0.0",
+  "description": "A small LRU cache utility",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/cache.test.js"
+  },
+  "license": "MIT"
+}
